@@ -44,24 +44,24 @@ See [`SKILL.md`](./SKILL.md) for the full phase-by-phase workflow.
 
 ### 1) Copy or symlink the skill folder
 
-From this repository root:
+From your local clone of this repository:
 
 ```bash
-cd /home/runner/work/skills/skills
+cd <path-to-skills-repo>
 ```
 
 For Claude-style agents:
 
 ```bash
 mkdir -p ~/.claude/skills
-ln -sfn /home/runner/work/skills/skills/ai-agent-development ~/.claude/skills/ai-agent-development
+ln -sfn "$(pwd)/ai-agent-development" ~/.claude/skills/ai-agent-development
 ```
 
 For Copilot-style local skills:
 
 ```bash
 mkdir -p ~/.copilot/skills
-ln -sfn /home/runner/work/skills/skills/ai-agent-development ~/.copilot/skills/ai-agent-development
+ln -sfn "$(pwd)/ai-agent-development" ~/.copilot/skills/ai-agent-development
 ```
 
 ### 2) Verify files
